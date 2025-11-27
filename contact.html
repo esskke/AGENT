@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Свяжитесь с Wanderlust Travel. Наши контакты, офис и форма обратной связи.">
+    <title>Контакты - Wanderlust Travel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="index.html">
+                    <span class="logo-icon">✈️</span>
+                    <span class="logo-text">Wanderlust</span>
+                </a>
+            </div>
+            <button class="nav__toggle" id="navToggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="index.html" class="nav__link">Главная</a></li>
+                <li><a href="tours.html" class="nav__link">Туры</a></li>
+                <li><a href="about.html" class="nav__link">О нас</a></li>
+                <li><a href="contact.html" class="nav__link active">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-header__title">Свяжитесь с нами</h1>
+                <p class="page-header__subtitle">Мы всегда рады помочь вам в организации путешествия</p>
+            </div>
+        </section>
+
+        <section class="contact-info section">
+            <div class="container">
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <div class="contact-card__icon">📞</div>
+                        <h3 class="contact-card__title">Телефон</h3>
+                        <p class="contact-card__text">+7 (495) 123-45-67</p>
+                        <p class="contact-card__text">+7 (800) 555-35-35</p>
+                        <p class="contact-card__note">Пн-Пт: 9:00 - 20:00<br>Сб-Вс: 10:00 - 18:00</p>
+                    </article>
+                    <article class="contact-card">
+                        <div class="contact-card__icon">✉️</div>
+                        <h3 class="contact-card__title">Email</h3>
+                        <p class="contact-card__text">info@wanderlust.ru</p>
+                        <p class="contact-card__text">booking@wanderlust.ru</p>
+                        <p class="contact-card__note">Ответим в течение 2 часов</p>
+                    </article>
+                    <article class="contact-card">
+                        <div class="contact-card__icon">📍</div>
+                        <h3 class="contact-card__title">Адрес</h3>
+                        <p class="contact-card__text">Москва, ул. Тверская, д. 1</p>
+                        <p class="contact-card__text">БЦ "Центральный", офис 501</p>
+                        <p class="contact-card__note">Метро: Охотный Ряд</p>
+                    </article>
+                    <article class="contact-card">
+                        <div class="contact-card__icon">💬</div>
+                        <h3 class="contact-card__title">Мессенджеры</h3>
+                        <p class="contact-card__text">WhatsApp: +7 (495) 123-45-67</p>
+                        <p class="contact-card__text">Telegram: @wanderlust_travel</p>
+                        <p class="contact-card__note">Онлайн 24/7</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section section section--gray">
+            <div class="container">
+                <div class="contact-form-wrapper">
+                    <div class="contact-form-info">
+                        <h2 class="section__title">Напишите нам</h2>
+                        <p>Заполните форму, и наш менеджер свяжется с вами в ближайшее время для консультации по подбору тура.</p>
+                        <ul class="contact-benefits">
+                            <li>✓ Бесплатная консультация</li>
+                            <li>✓ Индивидуальный подбор тура</li>
+                            <li>✓ Лучшие цены на рынке</li>
+                            <li>✓ Помощь в оформлении визы</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Ваше имя *</label>
+                            <input type="text" id="name" name="name" class="form-input" required minlength="2">
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="destination" class="form-label">Интересующее направление</label>
+                            <select id="destination" name="destination" class="form-input">
+                                <option value="">Выберите направление</option>
+                                <option value="maldives">Мальдивы</option>
+                                <option value="japan">Япония</option>
+                                <option value="italy">Италия</option>
+                                <option value="iceland">Исландия</option>
+                                <option value="bali">Бали</option>
+                                <option value="norway">Норвегия</option>
+                                <option value="other">Другое направление</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Ваше сообщение</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="Расскажите о ваших пожеланиях к путешествию"></textarea>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">Я согласен с <a href="#" class="form-link">политикой конфиденциальности</a> *</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+                        <p class="form-note">* - обязательные поля</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div id="map" style="height: 400px; width: 100%;"></div>
+            <div class="map-overlay">
+                <h3>Наш офис на карте</h3>
+                <p>Москва, ул. Тверская, д. 1, офис 501</p>
+                <p>Метро: Охотный Ряд (5 минут пешком)</p>
+                <button class="btn btn--primary" onclick="openMapFullscreen()">Открыть карту</button>
+            </div>
+        </section>
+
+        <div class="modal" id="mapModal">
+            <div class="modal__content" style="max-width: 90%; max-height: 90%;">
+                <button class="modal__close" onclick="closeMapModal()">&times;</button>
+                <h2 class="modal__title">Наш офис на карте</h2>
+                <div id="fullscreenMap" style="height: 500px; width: 100%;"></div>
+            </div>
+        </div>
+
+        <div class="success-message" id="successMessage">
+            <div class="success-message__content">
+                <div class="success-message__icon">✓</div>
+                <h3>Спасибо за обращение!</h3>
+                <p>Мы свяжемся с вами в ближайшее время.</p>
+                <button class="btn btn--primary" onclick="closeSuccessMessage()">Закрыть</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h4 class="footer__title">Wanderlust Travel</h4>
+                    <p class="footer__text">Создаём незабываемые путешествия с 2010 года</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contacts">
+                        <li>📞 +7 (495) 123-45-67</li>
+                        <li>✉️ info@wanderlust.ru</li>
+                        <li>📍 Москва, ул. Тверская, 1</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Wanderlust Travel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</body>
+</html>

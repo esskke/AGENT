@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wanderlust Travel - премиальное турагентство. Организуем незабываемые путешествия по всему миру.">
+    <title>Wanderlust Travel - Откройте мир вместе с нами</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="index.html">
+                    <span class="logo-icon">✈️</span>
+                    <span class="logo-text">Wanderlust</span>
+                </a>
+            </div>
+            <button class="nav__toggle" id="navToggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="index.html" class="nav__link active">Главная</a></li>
+                <li><a href="tours.html" class="nav__link">Туры</a></li>
+                <li><a href="about.html" class="nav__link">О нас</a></li>
+                <li><a href="contact.html" class="nav__link">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content container">
+                <h1 class="hero__title">Откройте мир вместе с нами</h1>
+                <p class="hero__subtitle">Создаём незабываемые путешествия с 2010 года</p>
+                <a href="tours.html" class="btn btn--primary">Выбрать тур</a>
+            </div>
+            <div class="hero__overlay"></div>
+        </section>
+
+        <section class="features section">
+            <div class="container">
+                <h2 class="section__title">Почему выбирают нас</h2>
+                <div class="features__grid">
+                    <article class="feature-card">
+                        <div class="feature-card__icon">🌍</div>
+                        <h3 class="feature-card__title">150+ стран</h3>
+                        <p class="feature-card__text">Организуем туры в самые удивительные уголки планеты</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card__icon">⭐</div>
+                        <h3 class="feature-card__title">Премиум сервис</h3>
+                        <p class="feature-card__text">Индивидуальный подход и внимание к каждой детали</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card__icon">💼</div>
+                        <h3 class="feature-card__title">14 лет опыта</h3>
+                        <p class="feature-card__text">Тысячи довольных клиентов по всему миру</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card__icon">🛡️</div>
+                        <h3 class="feature-card__title">Безопасность</h3>
+                        <p class="feature-card__text">Полное страхование и поддержка 24/7</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-tours section section--gray">
+            <div class="container">
+                <h2 class="section__title">Популярные направления</h2>
+                <div class="tours__grid">
+                    <article class="tour-card">
+                        <div class="tour-card__image tour-card__image--maldives"></div>
+                        <div class="tour-card__content">
+                            <h3 class="tour-card__title">Мальдивы</h3>
+                            <p class="tour-card__description">Райский отдых на белоснежных пляжах</p>
+                            <div class="tour-card__footer">
+                                <span class="tour-card__price">от 150 000 ₽</span>
+                                <a href="tours.html" class="btn btn--small">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-card__image tour-card__image--japan"></div>
+                        <div class="tour-card__content">
+                            <h3 class="tour-card__title">Япония</h3>
+                            <p class="tour-card__description">Культура и традиции Страны восходящего солнца</p>
+                            <div class="tour-card__footer">
+                                <span class="tour-card__price">от 180 000 ₽</span>
+                                <a href="tours.html" class="btn btn--small">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-card__image tour-card__image--italy"></div>
+                        <div class="tour-card__content">
+                            <h3 class="tour-card__title">Италия</h3>
+                            <p class="tour-card__description">История, искусство и гастрономия</p>
+                            <div class="tour-card__footer">
+                                <span class="tour-card__price">от 120 000 ₽</span>
+                                <a href="tours.html" class="btn btn--small">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta section">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Готовы к новым приключениям?</h2>
+                    <p class="cta__text">Свяжитесь с нами и мы подберём идеальный тур специально для вас</p>
+                    <a href="contact.html" class="btn btn--secondary">Связаться с нами</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h4 class="footer__title">Wanderlust Travel</h4>
+                    <p class="footer__text">Создаём незабываемые путешествия с 2010 года</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="tours.html">Туры</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contacts">
+                        <li>📞 +7 (495) 123-45-67</li>
+                        <li>✉️ info@wanderlust.ru</li>
+                        <li>📍 Москва, ул. Тверская, 1</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Wanderlust Travel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
